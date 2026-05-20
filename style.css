@@ -54,7 +54,27 @@ h1, h2, h3, h4, h5, h6 {
 }
 .nughead {
     text-align: center;
-    margin-top: 20px;
+    margin: 20px 0px;
+    color: var(--primary-color);
+}
+.nugget1 {
+    flex: 1;
+    min-width: 280px; /* Minimum width before stacking */
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+.nugget1 p {
+    color: var(--text-color-dark);
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    padding: 0 10px;
+    text-align: justify;
+    hyphens: auto;
+    word-spacing: -0.03em;
 }
 
 /* Reusable Utility Classes */
